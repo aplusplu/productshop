@@ -1,0 +1,35 @@
+.grid {
+  width: 100%;
+  display: grid;
+  gap: 2rem;
+  padding: 0 2rem;
+  grid-template-columns: repeat(1, 1fr); /* mobile default */
+}
+
+/* Small tablets: 2 per row */
+@media (min-width: 480px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets: 3 per row */
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Medium screens: 4 per row */
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Large screens: 5 per row */
+@media (min-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

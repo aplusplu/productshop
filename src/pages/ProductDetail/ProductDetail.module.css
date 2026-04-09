@@ -1,0 +1,75 @@
+.container {
+    padding: 2rem 1rem;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  .back {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: #00ffff;
+    text-decoration: none;
+  }
+  
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border-radius: 1rem;
+    overflow: hidden;
+    padding: 1.5rem;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+  }
+  
+  .image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 1rem;
+  }
+  
+  .info {
+    margin-top: 1rem;
+  }
+  
+  .price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #00ffff;
+    margin-top: 1rem;
+  }
+  
+  .addToCart {
+    margin-top: 1rem;
+    background: linear-gradient(to right, #31b540, #05f520);
+    color: #000;
+    border: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .addToCart:hover {
+    transform: scale(1.05);
+    background: linear-gradient(to right, #28a138, #03d313);
+  }
+  
+  @media (min-width: 768px) {
+    .card {
+      flex-direction: row;
+      gap: 2rem;
+    }
+  
+    .image {
+      flex: 1;
+    }
+  
+    .info {
+      flex: 1;
+      margin-top: 0;
+    }
+  }
+  

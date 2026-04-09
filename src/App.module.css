@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+}
+nav {
+  margin: 0;
+  padding: 0;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  overflow-x: hidden;
+}
+
+
+
+.app {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #1c1c1c, #121212);
+  color: #f2f2f2;
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.5s ease;
+}
